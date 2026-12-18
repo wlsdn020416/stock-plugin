@@ -1,0 +1,17 @@
+{
+  "description": "카카오톡 나와의 채팅으로 보내기 전에 양식, 200자 제한, 투자 추천 금지어를 검사합니다.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__claude_ai_PlayMCP__KakaotalkChat-MemoChat",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${CLAUDE_PLUGIN_ROOT}/hooks/check-kakao.ps1\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "stock-plugin",
+  "version": "0.1.0",
+  "description": "「오늘 증시 요약」: 한국거래소에서 KOSPI·KOSDAQ 지수를 가져와 터미널에 보여 주고 카카오톡 나와의 채팅으로 보냅니다. 투자 추천은 하지 않습니다.",
+  "author": {
+    "name": "wlsdn020416"
+  },
+  "repository": "https://github.com/wlsdn020416/stock-plugin",
+  "license": "MIT",
+  "keywords": ["stock", "krx", "kospi", "kosdaq", "kakaotalk"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "stock-plugin",
+  "owner": {
+    "name": "wlsdn020416"
+  },
+  "metadata": {
+    "description": "주식 알림 플러그인 장터"
+  },
+  "plugins": [
+    {
+      "name": "stock-plugin",
+      "source": "./",
+      "description": "「오늘 증시 요약」: 한국거래소 KOSPI·KOSDAQ 요약을 터미널과 카카오톡 나와의 채팅으로 보냅니다.",
+      "version": "0.1.0"
+    }
+  ]
+}
